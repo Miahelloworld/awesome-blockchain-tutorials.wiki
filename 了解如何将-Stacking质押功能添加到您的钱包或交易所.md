@@ -323,7 +323,7 @@ const stackingStatus = await client.getStatus();
 
 请注意，pox_address 属性是PoX合约程序对奖励BTC地址的内部表示。
 
-为了显示解锁时间，你需呀使用firstRewardCycle和lockPeriod字段
+为了显示解锁时间，你需要使用firstRewardCycle和lockPeriod字段
 
 恭喜你！完成此步骤后，您就成功地学会了如何：
 
