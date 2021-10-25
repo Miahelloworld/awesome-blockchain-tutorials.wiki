@@ -1,3 +1,5 @@
+该英文文档原地址：https://github.com/stacksgov/sips/blob/main/sips/sip-010/sip-010-fungible-token-standard.md
+
 **前言**
 
 SIP号码：010
